@@ -1,5 +1,13 @@
 ---
 layout: home
+image: /assets/me.png
+seo:
+  type: Person
+  name: Nanne van Noord
+  links:
+    - "https://scholar.google.com/citations?user=wFDJzDkAAAAJ"
+    - "https://github.com/nanne"
+    - "https://bsky.app/profile/nanne.bsky.social"
 role: Associate Professor · Informatics Institute · University of Amsterdam
 ---
 

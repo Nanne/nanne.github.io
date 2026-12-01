@@ -5,4 +5,5 @@
 <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
 <link rel="icon" href="{{ "/favicon.ico" | relative_url }}">
 <script src="{{ "/assets/js/darkmode.js" | relative_url }}"></script>
-{% seo %}
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+{% seo title=false %}

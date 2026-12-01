@@ -2,7 +2,8 @@ title:       "Nanne van Noord"
 author:      Nanne van Noord
 email:       n.j.e.vannoord@uva.nl
 url:         "https://nanne.github.io"
-description: "Nanne van Noord, Associate Professor at the University of Amsterdam"
+description: "Nanne van Noord is an Associate Professor at the University of Amsterdam working on computer vision and multimodal AI for visual culture."
+lang:        en_GB
 
 # Top menu (the name on the left always links home)
 navigation:
@@ -39,6 +40,7 @@ sass:
   style: compressed
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 exclude:
   - README.md
   - Gemfile
