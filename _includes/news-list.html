@@ -1,0 +1,14 @@
+{%- comment -%} Usage: include news-list.html limit=5  (omit limit for all items) {%- endcomment -%}
+{%- assign items = site.data.news | sort: "date" | reverse -%}
+{%- assign n = include.limit | default: items.size -%}
+<ul class="news-list">
+  {%- for item in items limit: n %}
+  <li>
+    <span class="news-date">{{ item.date | date: "%b %Y" }}</span>
+    <div class="news-text">
+      {%- if item.title %}<strong>{{ item.title }}.</strong> {% endif -%}
+      {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>

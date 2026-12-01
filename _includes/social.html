@@ -1,0 +1,6 @@
+<ul class="social">
+  {%- for link in site.social %}
+  {%- capture icon_file %}icons/{{ link.icon }}.svg{% endcapture %}
+  <li><a href="{{ link.url }}" title="{{ link.title }}" aria-label="{{ link.title }}"{% unless link.url contains "mailto:" %} target="_blank" rel="noopener"{% endunless %}>{% include {{ icon_file }} %}</a></li>
+  {%- endfor %}
+</ul>

@@ -1,0 +1,18 @@
+{%- assign p = include.pub -%}
+<li class="pub">
+  {%- if p.image %}
+  <img class="pub-image" src="{{ p.image | relative_url }}" alt="">
+  {%- endif %}
+  <div class="pub-body">
+    <div class="pub-title">{{ p.title }}</div>
+    <div class="pub-authors">{{ p.authors | replace: "Nanne van Noord", "<strong>Nanne van Noord</strong>" }}</div>
+    <div class="pub-venue"><em>{{ p.venue }}</em>, {{ p.year }}{% if p.note %} &middot; {{ p.note }}{% endif %}</div>
+    {%- if p.links %}
+    <div class="pub-links">
+      {%- for l in p.links %}
+      <a href="{{ l[1] | relative_url }}" target="_blank" rel="noopener">{{ l[0] }}</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</li>

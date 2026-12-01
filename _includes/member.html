@@ -1,0 +1,28 @@
+{%- assign m = include.member -%}
+<li class="member">
+  {%- if m.photo %}
+  <img class="member-photo" src="{{ m.photo | relative_url }}" alt="{{ m.name }}">
+  {%- else %}
+  {%- assign parts = m.name | split: " " %}
+  <div class="member-photo member-initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+  {%- endif %}
+  <div class="member-info">
+    <div class="member-name">{{ m.name }}</div>
+    {%- if m.topic %}<div class="member-topic">{{ m.topic }}</div>{% endif %}
+    <div class="member-meta">
+      {%- if m.cosupervisor %}with {{ m.cosupervisor }} &middot; {% endif -%}
+      {{ m.years }}
+      {%- if m.note %} &middot; {{ m.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif -%}
+    </div>
+    {%- if m.bio %}
+    <div class="member-bio">{{ m.bio | markdownify }}</div>
+    {%- endif %}
+    {%- if m.links %}
+    <div class="member-links">
+      {%- for l in m.links %}
+      <a href="{{ l[1] }}" target="_blank" rel="noopener">{{ l[0] }}</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</li>

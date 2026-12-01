@@ -1,0 +1,137 @@
+# Team members shown on /team/, per section in this order.
+# To move someone to alumni, cut their entry and paste it under `alumni`.
+# Photos go in /assets/img/team/; without a photo, initials are shown.
+# `bio` is freeform markdown (a few sentences); `note` is a short status line.
+#
+#   - name: Full Name
+#     topic: Thesis / project topic
+#     years: 2026–
+#     cosupervisor: Prof. Someone        # optional
+#     photo: /assets/img/team/name.jpg   # optional
+#     note: Now at ...                   # optional, markdown links allowed
+#     bio: |                             # optional
+#       A few sentences about this person.
+#     links:                             # optional, any label -> url
+#       Website: https://...
+#       Scholar: https://...
+#       LinkedIn: https://...
+
+postdocs:
+  - name: Melika Ayoughi
+    topic: "HERAtlas: Mapping and Making Sense of Gender Gaps in Art"
+    years: 2026–
+    photo: /assets/img/team/melika.png
+    note: "Also part of the [Hera Collective](https://heracollective.org/)"
+    links:
+      Website: https://melika.xyz
+      LinkedIn: https://www.linkedin.com/in/melika-ayoughi/
+
+  - name: Piera Riccio
+    topic: "Visual Imaginaries of Gender: The potentials and limitations of GenAI"
+    years: 2025–
+    photo: /assets/img/team/piera.jpg
+    note: "Also part of the [Hera Collective](https://heracollective.org/)"
+    links:
+      Scholar: https://scholar.google.com/citations?user=ejhiyEIAAAAJ
+
+phd:
+  - name: Selina Khan
+    topic: Interactive Exploration of Bias in Cultural Heritage Collections
+    years: 2025–
+    cosupervisor: Dr. Shenghui Wang (University of Twente)
+    photo: /assets/img/team/selina.jpeg
+    note: "Also part of the [Hybrid Intelligence Centre](https://www.hybrid-intelligence-centre.nl/)"
+    links:
+      Scholar: https://scholar.google.com/citations?user=MAoZ-5QAAAAJ
+
+  - name: Carlo Bretti
+    topic: Artificial Intelligence for Film
+    years: 2022–
+    cosupervisor: Dr. Pascal Mettes
+    photo: /assets/img/team/carlo.jpeg
+    links:
+      Website: https://carlobretti.github.io
+      LinkedIn: https://www.linkedin.com/in/carlobretti/
+
+  - name: Wangyuan Ding
+    topic: Polysemic Vision-Language Representation Learning
+    years: 2022–
+    photo: /assets/img/team/wangyuan.jpeg
+    links:
+      LinkedIn: https://www.linkedin.com/in/wangyuan-ding-b940b518b/
+
+visiting:
+  - name: David Erroz Arroyo
+    topic: Visiting PhD from the Universidad Pública de Navarra
+    years: "2026"
+    photo: /assets/img/team/david.jpg
+
+  - name: Tiancheng Liu
+    topic: Visiting PhD from the Hong Kong University of Science and Technology (Guangzhou)
+    years: "2026"
+    photo: /assets/img/team/tiancheng.PNG
+
+  - name: Inês Nunes Teixeira
+    topic: Visiting PhD from the University of Porto
+    years: "2023"
+    photo: /assets/img/team/ines.jpeg
+
+alumni:
+  - name: Tim Alpherts
+    topic: "PhD: Explainable Computer Vision for Cities"
+    years: 2020–2026
+    cosupervisor: Prof. Sennay Ghebreab
+    note: Now postdoc in the MultiX lab
+    photo: /assets/img/team/tim.jpeg
+    links:
+      LinkedIn: https://www.linkedin.com/in/tim-alpherts/
+
+  - name: Mina Ghadimi Atigh
+    topic: "Postdoc: Archival Landscapes of AI"
+    years: 2025–2026
+    photo: /assets/img/team/mina.jpg
+    links:
+      Website: https://minaghadimi.github.io/
+      Scholar: https://scholar.google.com/citations?user=pEQ6z9sAAAAJ
+
+  - name: Sarah Ibrahimi
+    topic: "PhD: Learning from real-world data challenges for similarity search"
+    years: 2018–2024
+    cosupervisor: Prof. Marcel Worring
+    photo: /assets/img/team/sarah.jpg
+    links:
+      Scholar: https://scholar.google.com/citations?user=SKSOF8kAAAAJ
+      LinkedIn: https://www.linkedin.com/in/sarah-ibrahimi-45390552/
+
+  - name: Jiayi Shen
+    topic: "PhD: Mitigating bias in multi-task learning"
+    years: 2020–2024
+    cosupervisor: Prof. Marcel Worring
+    photo: /assets/img/team/jiayi.jpg
+    links:
+      Website: https://autumn9999.github.io
+      Scholar: https://scholar.google.com/citations?user=RMOeDywAAAAJ
+
+  - name: Sadaf Gulshad
+    topic: "Postdoc: Visual Exploration of Media Archives"
+    years: 2022–2023
+    photo: /assets/img/team/sadaf.png
+    links:
+      Website: https://sites.google.com/view/sadafgulshad/
+      LinkedIn: https://www.linkedin.com/in/sadaf-gulshad-6825b636/
+
+  - name: Teng Long
+    topic: "Postdoc: Visual Exploration of Media Archives"
+    years: 2022–2023
+    photo: /assets/img/team/teng.png
+    links:
+      Website: https://tenglon.github.io
+      LinkedIn: https://www.linkedin.com/in/tenglong-926500116/
+
+  - name: Gjorgji Strezoski
+    topic: "PhD: Information sharing methods for multi-task learning"
+    years: 2017–2022
+    cosupervisor: Prof. Marcel Worring
+    photo: /assets/img/team/gjorgji.jpeg
+    links:
+      Scholar: https://scholar.google.nl/citations?user=rRqGXOoAAAAJ

@@ -1,0 +1,128 @@
+# Selected publications, grouped by year on /research/ (order within a year
+# follows this file). "Nanne van Noord" is automatically bolded in authors.
+# `links`: any label -> url; each becomes a small button. `image` and `note`
+# are optional.
+#
+# - title: Paper title
+#   authors: First Author, Nanne van Noord
+#   venue: Conference or Journal
+#   year: 2026
+#   note: Oral                         # optional
+#   image: /assets/img/pubs/file.png   # optional thumbnail
+#   links:
+#     pdf: https://...
+#     code: https://github.com/...
+#     project: https://...
+
+- title: Gender Artifacts from Art History to Text-to-Image Generation
+  authors: Piera Riccio, Miriam Doh, Benedikt T. A. Höltgen, Noa Garcia, Nanne van Noord
+  venue: Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track
+  year: 2026
+  links:
+    arxiv: https://arxiv.org/abs/2606.05829
+
+- title: "Operationalising the subjective: Coding visual art with AI"
+  authors: Nanne van Noord
+  venue: Current Opinion in Psychology
+  year: 2026
+  links:
+    html: https://doi.org/10.1016/j.copsyc.2026.102386
+
+- title: Image Polysemy in Contrastive Vision-Language Learning
+  authors: Wangyuan Ding, Nanne van Noord
+  venue: IEEE International Conference on Content-Based Multimedia Indexing (CBMI)
+  year: 2026
+
+- title: Are Multimodal LLMs Movie Buffs?
+  authors: Carlo Bretti, Pascal Mettes, Nanne van Noord
+  venue: "Findings of the Association for Computational Linguistics: EACL"
+  year: 2026
+  links:
+    pdf: https://doi.org/10.18653/v1/2026.findings-eacl.139
+
+- title: The Iconicity of the Generated Image
+  authors: Nanne van Noord, Noa Garcia
+  venue: Conference on Ethics and Aesthetics of Artificial Images
+  year: 2025
+  links:
+    arxiv: https://arxiv.org/abs/2509.16473
+
+- title: Artifacts of Idiosyncracy in Global Street View Data
+  authors: Tim Alpherts, Sennay Ghebreab, Nanne van Noord
+  venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+  year: 2025
+  links:
+    html: https://doi.org/10.1145/3715275.3732029
+
+- title: "EMPLACE: Self-Supervised Urban Scene Change Detection"
+  authors: Tim Alpherts, Sennay Ghebreab, Nanne van Noord
+  venue: AAAI Conference on Artificial Intelligence (AAAI)
+  year: 2025
+  links:
+    html: https://doi.org/10.1609/aaai.v39i2.32167
+
+- title: "TULIP: Token-length Upgraded CLIP"
+  authors: Ivona Najdenkoska, Mohammad Mahdi Derakhshani, Yuki M. Asano, Nanne van Noord, Marcel Worring, Cees G. M. Snoek
+  venue: International Conference on Learning Representations (ICLR)
+  year: 2025
+  links:
+    arxiv: https://arxiv.org/abs/2410.10034
+
+- title: "Find the Cliffhanger: Multi-modal Trailerness in Soap Operas"
+  authors: Carlo Bretti, Pascal Mettes, Hendrik Vincent Koops, Daan Odijk, Nanne van Noord
+  venue: International Conference on Multimedia Modeling (MMM)
+  year: 2024
+  links:
+    html: https://doi.org/10.1007/978-3-031-53308-2_15
+    arxiv: https://arxiv.org/abs/2401.16076
+
+- title: Context-Infused Visual Grounding for Art
+  authors: Selina Khan, Nanne van Noord
+  venue: Vision for Art (VISART) Workshop at ECCV
+  year: 2024
+  links:
+    html: https://doi.org/10.1007/978-3-031-91572-7_8
+
+- title: Perceptive Visual Urban Analytics is Not (Yet) Suitable for Municipalities
+  authors: Tim Alpherts, Sennay Ghebreab, Yen-Chia Hsu, Nanne van Noord
+  venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+  year: 2024
+  links:
+    html: https://doi.org/10.1145/3630106.3658976
+
+- title: "Drawing Insights: Sequential Representation Learning in Comics"
+  authors: Sam Titarsolej, Neil Cohn, Nanne van Noord
+  venue: British Machine Vision Conference (BMVC)
+  year: 2024
+  links:
+    pdf: https://bmva-archive.org.uk/bmvc/2024/papers/Paper_650/paper.pdf
+
+- title: "Blind Dates: Examining the Expression of Temporality in Historical Photographs"
+  authors: Alexandra Barancová, Melvin Wevers, Nanne van Noord
+  venue: Computational Humanities Research (CHR)
+  year: 2023
+  links:
+    pdf: https://ceur-ws.org/Vol-3558/paper5790.pdf
+    arxiv: https://arxiv.org/abs/2310.06633
+
+- title: Prototype-based Dataset Comparison
+  authors: Nanne van Noord
+  venue: International Conference on Computer Vision (ICCV)
+  year: 2023
+  links:
+    html: https://doi.org/10.1109/iccv51070.2023.00186
+    project: https://nanne.github.io/ProtoSim/
+
+- title: "An Analytics of Culture: Modeling Subjectivity, Scalability, Contextuality, and Temporality"
+  authors: Nanne van Noord, Melvin Wevers, Tobias Blanke, Julia Noordegraaf, Marcel Worring
+  venue: NeurIPS Workshop on Cultures in AI/AI in Culture
+  year: 2022
+  links:
+    arxiv: https://arxiv.org/abs/2211.07460
+
+- title: A Survey of Computational Methods for Iconic Image Analysis
+  authors: Nanne van Noord
+  venue: Digital Scholarship in the Humanities
+  year: 2022
+  links:
+    html: https://doi.org/10.1093/llc/fqac003

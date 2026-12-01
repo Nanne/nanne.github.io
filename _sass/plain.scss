@@ -1,339 +1,307 @@
-@import "ext/fonts";
-@import "ext/normalize";
-@import "syntax";
-
 $linkColor: #0a59b0;
-$mobileW: 768px;
-$smallMobileW: 480px;
-$bigScreenW: 1600px;
-$leftWidth: 220px;
+$text: #222;
+$muted: #666;
+$rule: #e6e6e6;
+$mobileW: 680px;
+$maxW: 1000px;
 
-*,
-*:before,
-*:after {
-  box-sizing: border-box;
-}
+*, *:before, *:after { box-sizing: border-box; }
 
 body {
   font-family: "Raleway", sans-serif;
   font-size: 16px;
-  line-height: 1.2em;
+  line-height: 1.5;
+  color: $text;
+  background: #fff;
   margin: 0;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-img,
-embed,
-object,
-video {
-  max-width: 100%;
-}
+img { max-width: 100%; }
 
 a {
-  color: #000;
-  transition: color 0.3s;
-  &:hover {
-    color: $linkColor;
-  }
+  color: $linkColor;
+  text-decoration: none;
+  &:hover { text-decoration: underline; }
 }
 
-h2 {
-  margin: 0.7em 0;
-  @media screen and (max-width: $mobileW) {
-    margin: 0.3em 0;
-  }
+h1, h2, h3, h4 { font-family: "Raleway", sans-serif; line-height: 1.25; }
+
+/* ---------- top menu ---------- */
+.site-header {
+  border-bottom: 1px solid $rule;
 }
-main {
-  margin: 0 90px;
+.nav {
+  max-width: $maxW;
+  margin: 0 auto;
+  padding: 18px 24px;
   display: flex;
-  height: 100%;
-
-  @media screen and (min-width: $bigScreenW) {
-    margin: 0 auto;
-    max-width: 1440px;
-  }
-  @media screen and (max-width: 1280px) {
-    margin: 0 75px;
-  }
-  @media screen and (max-width: 1024px) {
-    margin: 0 35px;
-  }
-
-  @media screen and (max-width: $mobileW) {
-    margin: 0 10px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  @media (max-width: $mobileW) {
     flex-direction: column;
+    align-items: flex-start;
   }
-  @media screen and (max-width: $smallMobileW) {
+}
+.nav-home {
+  font-size: 20px;
+  font-weight: 700;
+  color: $text;
+  &:hover, &.active { color: $text; text-decoration: none; }
+}
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  a {
+    color: $muted;
+    font-size: 16px;
+    &:hover { color: $linkColor; text-decoration: none; }
+    &.active { color: $text; border-bottom: 2px solid $linkColor; padding-bottom: 2px; }
+  }
+}
+.theme-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  display: flex;
+  color: $muted;
+  cursor: pointer;
+  &:hover { color: $linkColor; }
+}
+
+/* ---------- content ---------- */
+.container {
+  max-width: $maxW;
+  margin: 0 auto;
+  padding: 40px 24px 24px;
+}
+
+.page, .intro-text, .news-text, .member-bio, .topic-desc {
+  font-family: "Merriweather", serif;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.8;
+  strong { font-weight: 700; }
+}
+.page {
+  h2, h3 { font-family: "Raleway", sans-serif; font-weight: 700; }
+  h2 { margin-top: 2em; }
+}
+.page-title {
+  font-family: "Raleway", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 0.6em;
+}
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $muted;
+  border-bottom: 1px solid $rule;
+  padding-bottom: 8px;
+  margin: 2.5em 0 1em;
+}
+.lead { color: $muted; }
+.more { font-family: "Raleway", sans-serif; }
+.figure { text-align: center; margin: 1.5em 0; }
+
+/* ---------- home ---------- */
+.intro {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+  @media (max-width: $mobileW) {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+.intro-photo {
+  width: 260px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  @media (max-width: $mobileW) { width: 160px; }
+}
+.intro-text {
+  h1 {
+    font-family: "Raleway", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
     margin: 0;
   }
+  p:first-of-type { margin-top: 0.4em; }
+}
+.intro-role {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  color: $muted;
+  font-size: 17px;
+  margin: 4px 0 1em;
+}
 
-  .content {
-    @media screen and (min-width: $mobileW + 1) {
-      max-width: calc(100% - #{$leftWidth});
-      margin-left: $leftWidth;
-      width: 100%;
-    }
-  }
-  .about {
-    display: flex;
-    height: 100vh;
-    padding-bottom: 15vh;
-    @media screen and (max-width: $mobileW) {
-      height: auto;
-      padding: 5vh 30px;
-    }
-    @media screen and (max-width: $smallMobileW) {
-      padding: 5vh 20px;
-    }
-    @media screen and (min-width: $mobileW + 1) {
-      position: fixed;
-      max-width: 280px;
-    }
-    min-width: $leftWidth;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
-    h2 {
-      font-size: 22px;
-      margin-top: 25px;
-      margin-bottom: 0;
-      color: #222222;
-      font-weight: normal;
-    }
-    .tagline {
-      text-align: center;
-      font-size: 16px;
-      margin-top: 0px;
-      color: #aaa;
-      white-space: pre-wrap;
-      line-height: normal;
-    }
-    img {
-      max-width: 150px;
-    }
-    img.dark {
-      display: none;
-    }
-    .about-header {
-      display: flex;
-      flex-direction: column;
-      .about-title {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        margin-bottom: 17px;
-      }
-    }
-  }
-}
-#title {
-  a {
-    text-decoration: none;
-  }
-}
 .social {
-  list-style-type: none;
+  list-style: none;
   padding: 0;
+  margin: 1.2em 0 0;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  gap: 6px 16px;
   a {
-    margin-bottom: .5em;
-  }
-  li {
-    i {
-      font-size: 34px;
-    }
-  }
-}
-
-.navigation {
-  width: 80%;
-
-  ul {
-    list-style-type: none;
-    padding: 0;
-    margin-top: 0;
-
-    li:last-child {
-      a {
-        border-bottom: 0;
-      }
-    }
-
-    a {
-      display: block;
-      font-family: 'Merriweather';
-      text-align: center;
-      padding: 0.5rem 0;
-      text-decoration: none;
-
-      @media screen and (max-width: $mobileW) {
-        padding: 2rem 0;
-      }
-    }
-  }
-}
-
-.post-wrapper {
-  border-bottom: 1px solid #ececec;
-  margin-bottom: 1rem;
-  padding-bottom: 1rem;
-}
-
-.post-categories {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  li {
-    font-size: 14px;
-    float: left;
-    background-color: #e3e3e3;
-    padding: 5px 20px;
-    border-radius: 2px;
-    @media screen and (max-width: $mobileW) {
-      margin-top: 5px;
-    }
-    margin-right: 10px;
-  }
-}
-.post-date {
-  margin-right: 10px;
-  color: #555;
-  min-width: 150px;
-}
-.post-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 30px;
-  @media screen and (max-width: $mobileW) {
-    flex-direction: column;
-    align-items: baseline;
-    .post-date {
-      margin: 10px 0;
-    }
-  }
-}
-.post-link {
-  text-decoration: none;
-}
-
-.post-title {
-  line-height: 1.2em;
-  font-size: 28px;
-  margin-bottom: 10px;
-}
-.posts,
-.post-container {
-  list-style-type: none;
-  margin: 45px 30px;
-  @media screen and (max-width: $smallMobileW) {
-    margin-left: 20px;
-    margin-right: 20px;
-  }
-  @media screen and (max-width: $mobileW) {
-    padding: 0 !important;
-    margin-top: 0;
-  }
-}
-.post-container {
-  padding-left: 30px;
-}
-.post {
-  font-family: "Merriweather", sans-serif;
-  font-weight: 300;
-  color: #222;
-  line-height: 1.9em;
-  p {
-    margin-top: 10px;
-  }
-  a {
-    color: $linkColor;
-    text-decoration: none;
-    transition: border-bottom 0.4s;
-    &:hover {
-      border-bottom: 0.5px solid $linkColor;
-    }
-  }
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-family: Raleway, sans-serif;
-  }
-}
-.posts-labelgroup {
-  margin: 0 0 0.67em 0;
-  display: flex;
-  align-items: baseline;
-  border-bottom: 1px solid #eee;
-}
-
-#posts-label {
-  font-size: 15px;
-  color: #555;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 10px 0;
-  font-weight: normal;
-  margin: 0;
-  overflow: hidden;
-  transition: width 0.1s;
-}
-table {
-  th, td {
-    padding: 8px 13px;
-    border: 1px solid #dfe2e5;
-  }
-  th {
-    background-color: #eee;
-    font-family: Raleway;
-  }
-}
-
-footer {
-  display: none;
-}
-@media screen and (max-width: $mobileW) {
-  .about {
-    .about-header.condensed {
-      align-items: start;
-      align-self: start;
-      .about-title {
-        flex-direction: row;
-        margin-bottom: 10px;
-        img {
-          max-height: 40px;
-        }
-        h2 {
-          margin: 0 10px;
-        }
-      }
-      .tagline {
-        font-size: 18px;
-        margin-bottom: 0px;
-      }
-    }
-    .about-footer.condensed {
-      display: none;
-    }
-  }
-  footer.condensed {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 0 40px;
-    @media screen and (max-width: $smallMobileW){
-      margin: 0 20px;
-    }
-    border-top: 1px solid #eee;
+    color: $muted;
+    &:hover { color: $linkColor; }
+  }
+  svg { width: 22px; height: 22px; }
+}
+
+/* ---------- news ---------- */
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid $rule;
+    &:last-child { border-bottom: 0; }
+    @media (max-width: $mobileW) { flex-direction: column; gap: 2px; }
+  }
+}
+.news-date {
+  font-family: "Raleway", sans-serif;
+  color: $muted;
+  font-size: 14px;
+  min-width: 80px;
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+/* ---------- publications ---------- */
+.pub-year {
+  font-size: 20px;
+  margin: 1.8em 0 0.4em;
+  color: $muted;
+}
+.pub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pub {
+  display: flex;
+  gap: 18px;
+  padding: 12px 0;
+  font-family: "Raleway", sans-serif;
+  line-height: 1.45;
+}
+.pub-image { width: 160px; flex-shrink: 0; object-fit: cover; border: 1px solid $rule; }
+.pub-title { font-weight: 600; font-size: 17px; }
+.pub-authors { color: $muted; strong { color: $text; } }
+.pub-venue { color: $muted; }
+.pub-links {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  a {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid $linkColor;
+    border-radius: 3px;
+    padding: 1px 8px;
+    &:hover { background: $linkColor; color: #fff; text-decoration: none; }
   }
 }
 
-.about-title img {
-	border-radius: 50%;
+/* ---------- teaching ---------- */
+.course-list, .topic-list {
+  list-style: none;
+  padding: 0;
+  font-family: "Raleway", sans-serif;
+  li { padding: 10px 0; border-bottom: 1px solid $rule; &:last-child { border-bottom: 0; } }
 }
+.course-name { font-weight: 600; font-size: 17px; }
+.course-meta { color: $muted; }
+.topic-title { font-weight: 600; font-size: 17px; }
+.topic-level { color: $muted; font-size: 14px; margin-left: 6px; }
+.topic-desc p { margin: 4px 0 0; }
+
+/* ---------- team ---------- */
+.callout {
+  font-family: "Raleway", sans-serif;
+  background: #f4f7fb;
+  border-left: 3px solid $linkColor;
+  padding: 12px 16px;
+  margin: 1.5em 0;
+}
+.member {
+  display: flex;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid $rule;
+  &:last-child { border-bottom: 0; }
+}
+.member-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.member-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9edf2;
+  color: $muted;
+  font-family: "Raleway", sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+}
+.member-info { font-family: "Raleway", sans-serif; line-height: 1.45; }
+.member-name { font-weight: 700; font-size: 18px; }
+.member-topic { margin-top: 2px; }
+.member-meta { color: $muted; font-size: 14px; margin-top: 2px; }
+.member-bio p { margin: 8px 0 0; }
+.member-links {
+  margin-top: 6px;
+  font-size: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.alumni .member-photo { width: 64px; height: 64px; }
+.alumni .member-initials { font-size: 20px; }
+.alumni .member { padding: 10px 0; }
+
+/* ---------- footer ---------- */
+.site-footer {
+  max-width: $maxW;
+  margin: 40px auto 0;
+  padding: 20px 24px 40px;
+  border-top: 1px solid $rule;
+  color: $muted;
+  font-size: 14px;
+  .social { margin: 0 0 10px; svg { width: 18px; height: 18px; } }
+  p { margin: 0; }
+}
+
+table {
+  border-collapse: collapse;
+  th, td { padding: 8px 13px; border: 1px solid #dfe2e5; }
+  th { background-color: #eee; }
+}
+.page-title + h2 { margin-top: 0.5em; }

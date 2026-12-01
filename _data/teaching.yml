@@ -1,0 +1,49 @@
+# Courses shown on /teaching/ (in this order).
+#
+# - name: Course name
+#   programme: MSc Something
+#   institution: University of Amsterdam
+#   years: 2024–present
+#   url: https://...            # optional
+
+courses:
+  - name: Human-Centred Machine Learning
+    programme: MSc Artificial Intelligence
+    institution: University of Amsterdam
+    years: 2024–present
+    url: https://amsterdam-hcml.github.io/
+
+  - name: System Project
+    programme: BSc Information Science
+    institution: University of Amsterdam
+    years: 2026–present
+
+# Thesis topics shown under "Thesis supervision" on /teaching/.
+# `description` is freeform markdown.
+#
+#   - title: Topic title
+#     level: MSc / BSc            # optional
+#     description: |
+#       A few sentences, possibly with [links](https://...).
+
+# TODO edit: draft topics based on current projects
+thesis_topics:
+  - title: Culture and context in vision-language models
+    level: MSc
+    description: |
+      Images can mean different things to different people. How can vision-language models represent this polysemy and adapt to cultural context, rather than collapsing everything onto one "correct" description?
+
+  - title: Gender and representation in art and generative AI
+    level: MSc / BSc
+    description: |
+      Analysing how gender is represented in art collections and in the output of text-to-image models, connected to the Visual Imaginaries of Gender and HERAtlas projects.
+
+  - title: AI for film and audiovisual archives
+    level: MSc
+    description: |
+      Multimodal analysis of film and television: narrative structure, style, and new ways of exploring audiovisual archives.
+
+  - title: Computational analysis of visual narrative
+    level: MSc / BSc
+    description: |
+      Learning representations of comics and other sequential visual media to study how visual stories are structured.

@@ -1,0 +1,98 @@
+# News items. Order in this file doesn't matter (sorted by date on the site),
+# but adding new ones at the top keeps things tidy. The home page shows the
+# 5 most recent; /news/ shows everything. `text` is freeform markdown.
+#
+# - date: 2026-12-01
+#   title: Short headline            # optional, shown in bold
+#   text: |
+#     Some text with a [link](https://example.com), **bold**, etc.
+
+- date: 2026-12-01
+  title: NeurIPS E&D paper
+  text: |
+    Our work on [Gender Artifacts from Art History to Text-to-Image Generation](https://arxiv.org/abs/2606.05829) will be presented at NeurIPS 2026 in Paris, do drop by if you're interested!
+
+- date: 2026-06-05
+  title: Promoted to Associate Professor
+  text: |
+    Grateful to the University of Amsterdam's Informatics Institute for confirming my promotion to Associate Professor, looking forward to developing my research focus on Cultural Representation Learning and growing my lab!
+
+- date: 2026-04-22
+  title: Tim Alpherts PhD defense
+  text: |
+    Very proud that Tim Alpherts defended his PhD thesis on [Explainable Computer Vision for Cities](https://www.uva.nl/en/content/events/2026/04/explainable-computer-vision-for-cities.html)!
+
+- date: 2026-04-16
+  title: Co-organising VISART VIII
+  text: |
+    This year we are organising [VISART VIII](https://visarts.eu) at ECCV 2026 again - consider joining us in Malmö, Sweden if you're interested in Computer Vision for Art!
+
+- date: 2026-02-01
+  title: HERAtlas project
+  text: |
+    HERAtlas – named after the ancient goddess guardian of women – seeks to safeguard and illuminate women's artistic contributions, through an interactive atlas that visualises both the presence and the absence of art created by women. A collaboration with Dr. Eftychia Stamkou, Dr. Melvin Wevers, and Studio Bertels.
+
+- date: 2025-03-11
+  title: Visual Imaginaries of Gender
+  text: |
+    Very excited that the University of Amsterdam has decided [to fund our project Visual Imaginaries of Gender: The potentials and limitations of GenAI](https://rdt.uva.nl/research/research-projects/visual-imaginaries-of-gender-the-potentials-and-limitations-of-genai/visual-imaginaries-of-gender-the-potentials-and-limitations-of-genai.html)!
+
+- date: 2025-01-28
+  title: NWO grant (NWA Art Route)
+  text: |
+    In the coming two years I will be working with [Christian Olesen](https://www.uva.nl/profiel/o/l/c.g.olesen/c.g.olesen.html) and the [EYE museum](https://www.eyefilm.nl/en) on a project on AI, Sustainability, and Film Archives funded by [NWO under the NWA art route](https://www.nwo.nl/en/calls/nwa-innovative-projects-within-routes).
+
+- date: 2024-07-22
+  title: Paper on comics at BMVC 2024
+  text: |
+    Our paper with Sam Titarsolej (MSc AI student!) and Neil Cohn on learning representations of comic panels, ["Drawing Insights: Sequential Representation Learning in Comics"](https://bmva-archive.org.uk/bmvc/2024/papers/Paper_650/paper.pdf), was presented at BMVC 2024!
+
+- date: 2024-07-04
+  title: Co-organising VISART VII
+  text: |
+    I'm co-organising [VISART VII](https://visarts.eu) at ECCV 2024 in Milan.
+
+- date: 2024-06-30
+  title: Paper at FAccT 2024
+  text: |
+    Tim Alpherts presented our paper ["Perceptive Visual Urban Analytics is Not (Yet) Suitable for Municipalities"](https://dl.acm.org/doi/10.1145/3630106.3658976) at FAccT 2024!
+
+- date: 2023-09-12
+  title: Paper at ICCV 2023
+  text: |
+    My paper Prototype-based Dataset Comparison was accepted at ICCV 2023, read more about it on the [project page](https://nanne.github.io/ProtoSim/).
+
+- date: 2022-10-26
+  title: Interview on generative AI for art
+  text: |
+    I was interviewed by Folia on generative AI for art, read the (Dutch) article [here](https://www.folia.nl/wetenschap/153725/kunstmatige-intelligentie-als-de-kunstenaar-van-morgen).
+
+- date: 2022-09-04
+  title: Cultural Analytics Lab
+  text: |
+    We've started a new lab at the UvA that brings together AI and Culture: [canal-lab.uva.nl](http://canal-lab.uva.nl).
+
+- date: 2022-06-01
+  title: Hiring a PhD student
+  text: |
+    For the AI4FILM project, a collaboration between the UvA Informatics Institute and [Kaspar AI](https://www.kasparai.com/), we were looking to hire a PhD student to support film analysis and production with the help of AI.
+
+- date: 2022-03-14
+  title: CVPR paper on hyperbolic image segmentation
+  text: |
+    Our [paper on hyperbolic image segmentation](https://arxiv.org/abs/2203.05898) has been accepted at CVPR 2022!
+
+- date: 2022-03-07
+  title: Paper on iconic images
+  text: |
+    My article surveying computational methods for iconic image analysis has been [published](https://academic.oup.com/dsh/advance-article/doi/10.1093/llc/fqac003/6534688) in Digital Scholarship in the Humanities.
+
+- date: 2021-10-11
+  title: Hiring a PhD student and two postdocs
+  text: |
+    I was looking for a PhD student and two postdocs interested in Computer Vision, Multimedia, and AI, and the role these play in the analysis of culture and media.
+
+- date: 2021-06-01
+  title: New job
+  text: |
+    Started as Assistant Professor in the [Multimedia Analytics](https://multix.io/) lab of the University of Amsterdam!

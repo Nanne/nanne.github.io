@@ -1,39 +1,45 @@
-remote_theme: samarsault/plainwhite-jekyll
-title:       "Nanne"
-email:       nannevannoord@gmail.com
+title:       "Nanne van Noord"
 author:      Nanne van Noord
-url:         "http://nanne.github.io"
-description: "Nanne's website"
-show_excerpts: true
+email:       n.j.e.vannoord@uva.nl
+url:         "https://nanne.github.io"
+description: "Nanne van Noord, Associate Professor at the University of Amsterdam"
 
-plainwhite:
-  name: Nanne van Noord
-  tagline: Associate Professor of Visual Culture and Multimedia
-  date_format: "%b %-d, %Y"
-  sitemap: true 
-  search: false 
-  dark_mode: true
-  portfolio_image: "assets/me.png" 
-  html_lang: "en" 
-  condensed_mobile:
-    #- home
-    - page
-    - post
-  # generate social links in footer
-  social_links:
-    bluesky: nanne.bsky.social
-    github:  nanne
-    scholar: wFDJzDkAAAAJ
-  navigation: 
-    - title: About
-      url: "/about"
-    - title: Contact
-      url: "mailto:n.j.e.vannoord@uva.nl"
+# Top menu (the name on the left always links home)
+navigation:
+  - title: About
+    url: /
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: Team
+    url: /team/
+
+# Links shown on the home page and in the footer.
+# `icon` refers to an SVG in _includes/icons/ (simpleicons.org has more).
+social:
+  - title: Email
+    icon: email
+    url: "mailto:n.j.e.vannoord@uva.nl"
+  - title: Google Scholar
+    icon: googlescholar
+    url: "https://scholar.google.com/citations?user=wFDJzDkAAAAJ"
+  - title: GitHub
+    icon: github
+    url: "https://github.com/nanne"
+  - title: Bluesky
+    icon: bluesky
+    url: "https://bsky.app/profile/nanne.bsky.social"
 
 # Build settings
 markdown:     kramdown
 permalink:    pretty
 sass:
-        sass_dir: _sass
-plugins: 
+  sass_dir: _sass
+  style: compressed
+plugins:
   - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
